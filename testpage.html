@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Página de Teste - Busca</title>
+</head>
+<body>
+    <h1>Página de Teste</h1>
+    <form id="searchForm">
+        <label for="q">Buscar:</label>
+        <input type="text" id="q" name="q" />
+        <button type="submit">Pesquisar</button>
+    </form>
+    <div id="result"></div>
+    <script>
+        document.getElementById('searchForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const value = document.getElementById('q').value;
+            document.getElementById('result').textContent = 'Você buscou por: ' + value;
+        });
+    </script>
+</body>
+</html>

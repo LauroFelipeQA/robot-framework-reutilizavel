@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+.python-version
+venv/
+.env
+.env.*
+
+# Virtual environments
+.robot-project/.venv/
+.venv/
+
+# Robot Framework results and logs
+results/
+output.xml
+report.html
+log.html
+
+# Playwright traces / screenshots
+results/browser/
+results/playwright-*
+
+# VSCode
+.vscode/
+
+# PyCharm
+.idea/
+
+# macOS
+.DS_Store
+
+# node modules (if used)
+node_modules/
+
+# Logs
+*.log
+
+# Byte-compiled / distribution
+build/
+dist/
+
+# Misc
+*.sqlite3
+*.db
